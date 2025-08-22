@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#canvas1{
+    background: url('background.png');
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+
+}
+
+#overlay{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    pointer-events: none;
+}
+#playButton {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 200px;
+  height: 50px;   
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  background-color:crimson ;
+ border-radius :  4rem;
+ box-shadow: 0 0 1rem var(#0ef);
+ font-size: 1.6rem;
+ color: white;
+ letter-spacing : .1rem;
+ font-weight:600;
+ transition: .5s ease;
+  
+}
+#playButton:hover{
+ background-color: lightcoral;
+}
+
+.scoreBoard {
+    position: fixed;
+    top: 5%;
+    left: 5%;
+    font: 600 1.2vmax "Franklin Gothic Medium";
+    color: white;
+    display: none;
+  }
+
+form {
+    background-color: rgba(255, 255, 255, 0.158);
+    height: 60vh;
+    width: 60vw;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    border-radius: 5px;
+    justify-content: center;
+    align-items: center;
+  }
+  form > select,
+  form select option {
+    padding: 2vmax;
+    width: 20vw;
+    text-align: center;
+    font-size: 1.4vmax;
+    font-family: cursive;
+    outline: none;
+    transition: all 0.5s;
+    border: none;
+  }
+  form > input {
+    margin: 2vmax;
+    padding: 2vmax;
+    width: 20vw;
+    cursor: pointer;
+    border: none;
+    color: white;
+    transition: all 0.5s;
+    background-color: indianred;
+    font-size: 1.4vmax;
+    font-family: cursive;
+    outline: none;
+  }
+  
+  form > select:hover {
+    box-shadow: 0 0 10px white;
+  }
+  form > input:hover {
+    background-color: rgb(194, 27, 91);
+    box-shadow: 0 0 10px white;
+  }
+  .gameover > div {
+    margin: 2vmax;
+    color: white;
+    font: 600 1.2vmax cursive;
+  }
+  #playAgain {
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 250px;
+    height: 50px;   
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    background-color:crimson ;
+   border-radius :  4rem;
+   box-shadow: 0 0 1rem var(#0ef);
+   font-size: 1.6rem;
+   color: white;
+   letter-spacing : .1rem;
+   font-weight:600;
+   transition: .5s ease;
+    
+  }
+  #playAgain:hover{
+   background-color: lightcoral;
+  }
+#obstacles,#bull,#egg, #toad, #larva, #toads {
+     display: none;
+}
